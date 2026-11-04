@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" fill="none">
+  <!-- Decorative Mandala Flower Emblem -->
+  <g transform="translate(10, 10)">
+    <circle cx="40" cy="40" r="38" fill="#FFF1F1" stroke="#F04438" stroke-width="1.5" stroke-opacity="0.3"/>
+    <circle cx="40" cy="40" r="30" fill="none" stroke="#F04438" stroke-width="1" stroke-dasharray="3,3"/>
+    <circle cx="40" cy="40" r="22" fill="#F04438" fill-opacity="0.08"/>
+    <!-- Lotus / Henna Paisley center -->
+    <path d="M40 20 C45 28 55 35 48 48 C45 53 40 56 40 56 C40 56 35 53 32 48 C25 35 35 28 40 20 Z" fill="#F04438"/>
+    <path d="M40 32 C43 37 47 42 44 48 C42 51 40 52 40 52 C40 52 38 51 36 48 C33 42 37 37 40 32 Z" fill="#FFFFFF"/>
+    <!-- Side petals -->
+    <path d="M40 40 C47 34 56 38 57 47 C57 52 52 56 46 56 C42 56 40 53 40 53" stroke="#F04438" stroke-width="1.5" fill="none"/>
+    <path d="M40 40 C33 34 24 38 23 47 C23 52 28 56 34 56 C38 56 40 53 40 53" stroke="#F04438" stroke-width="1.5" fill="none"/>
+    <!-- Center delicate dot -->
+    <circle cx="40" cy="45" r="2" fill="#F04438"/>
+    <circle cx="40" cy="58" r="1.5" fill="#F04438"/>
+    <circle cx="40" cy="18" r="2" fill="#F04438"/>
+    <circle cx="18" cy="40" r="2" fill="#F04438"/>
+    <circle cx="62" cy="40" r="2" fill="#F04438"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="100" y="46" font-family="'Playfair Display', Georgia, serif" font-size="28" font-weight="700" fill="#111827" letter-spacing="-0.5">Prachi Mehndi</text>
+  <text x="102" y="68" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#F04438" letter-spacing="3.5">BHOPAL • BRIDAL ARTIST</text>
+</svg>
+

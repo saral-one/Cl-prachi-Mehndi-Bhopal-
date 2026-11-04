@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <defs>
+    <radialGradient id="arabGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF1F1"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="400" rx="16" fill="url(#arabGlow)"/>
+
+  <!-- Flowing diagonal creeper (bel) with bold shaded petals and leafy trails -->
+  <g transform="translate(100, 30)">
+    <!-- Diagonal organic stem -->
+    <path d="M50 320 Q180 220 220 150 T360 40" stroke="#801A10" stroke-width="4" fill="none"/>
+    <path d="M50 320 Q180 220 220 150 T360 40" stroke="#F04438" stroke-width="1.5" stroke-dasharray="6,4" fill="none"/>
+
+    <!-- Large Arabic Rose / Flower 1 -->
+    <g transform="translate(140, 190)">
+      <circle cx="30" cy="30" r="12" fill="#801A10"/>
+      <path d="M30 18 C38 8 50 14 50 25 C50 35 40 40 30 42 C20 40 10 35 10 25 C10 14 22 8 30 18 Z" fill="#F04438" fill-opacity="0.8"/>
+      <path d="M12 25 C2 35 8 48 20 48 C28 48 35 42 38 35" fill="#801A10" fill-opacity="0.6"/>
+      <path d="M48 25 C58 35 52 48 40 48 C32 48 25 42 22 35" fill="#801A10" fill-opacity="0.6"/>
+    </g>
+
+    <!-- Large Arabic Rose / Flower 2 -->
+    <g transform="translate(260, 90)">
+      <circle cx="25" cy="25" r="10" fill="#801A10"/>
+      <path d="M25 15 C32 6 42 12 42 21 C42 30 34 34 25 36 C16 34 8 30 8 21 C8 12 18 6 25 15 Z" fill="#F04438" fill-opacity="0.8"/>
+      <path d="M10 21 C2 30 7 40 17 40 C24 40 29 35 32 30" fill="#801A10" fill-opacity="0.6"/>
+      <path d="M40 21 C48 30 43 40 33 40 C26 40 21 35 18 30" fill="#801A10" fill-opacity="0.6"/>
+    </g>
+
+    <!-- Leaf Clusters along the trail -->
+    <path d="M90 280 C80 260 100 250 115 265 C105 285 85 295 90 280 Z" fill="#801A10"/>
+    <path d="M190 210 C210 200 220 220 205 235 C185 235 180 215 190 210 Z" fill="#801A10"/>
+    <path d="M220 120 C210 100 230 90 245 105 C235 125 215 135 220 120 Z" fill="#801A10"/>
+    <path d="M320 60 C340 50 350 70 335 85 C315 85 310 65 320 60 Z" fill="#801A10"/>
+  </g>
+
+  <!-- Bottom Badge Label -->
+  <rect x="200" y="340" width="200" height="36" rx="18" fill="#111827"/>
+  <text x="300" y="363" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">INDO-ARABIC FUSION</text>
+</svg>
+

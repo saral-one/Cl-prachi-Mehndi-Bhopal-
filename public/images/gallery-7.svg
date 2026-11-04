@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" fill="none">
+  <rect width="500" height="600" rx="20" fill="#FFF6F5"/>
+  <circle cx="250" cy="300" r="180" fill="#FFFFFF" stroke="#801A10" stroke-width="1.5" stroke-opacity="0.3"/>
+  
+  <!-- Forearm Bridal Glove Checkered Mesh -->
+  <g transform="translate(130, 120)">
+    <rect x="20" y="30" width="200" height="280" rx="16" fill="#FFFFFF" stroke="#801A10" stroke-width="2"/>
+    <!-- Intricate lattice -->
+    <g stroke="#801A10" stroke-width="1" opacity="0.5">
+      <line x1="20" y1="80" x2="220" y2="80"/><line x1="20" y1="130" x2="220" y2="130"/>
+      <line x1="20" y1="180" x2="220" y2="180"/><line x1="20" y1="230" x2="220" y2="230"/>
+      <line x1="70" y1="30" x2="70" y2="310"/><line x1="120" y1="30" x2="120" y2="310"/><line x1="170" y1="30" x2="170" y2="310"/>
+    </g>
+    <!-- Cross diagonal highlights -->
+    <path d="M20 80 L70 30 M70 130 L120 80 M120 180 L170 130 M170 230 L220 180" stroke="#F04438" stroke-width="1.5"/>
+  </g>
+
+  <!-- Tag Pill -->
+  <rect x="175" y="520" width="150" height="34" rx="17" fill="#111827"/>
+  <text x="250" y="542" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">BRIDAL GLOVE</text>
+</svg>
+

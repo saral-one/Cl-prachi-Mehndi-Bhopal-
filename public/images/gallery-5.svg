@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" fill="none">
+  <rect width="500" height="600" rx="20" fill="#FFF6F5"/>
+  <circle cx="250" cy="300" r="180" fill="#FFFFFF" stroke="#801A10" stroke-width="1.5" stroke-opacity="0.3"/>
+  
+  <!-- Minimalist Wrist Cuff & Finger Rings -->
+  <g transform="translate(130, 150)">
+    <!-- Sleek modern cuff -->
+    <rect x="20" y="80" width="200" height="25" rx="12" fill="#801A10"/>
+    <rect x="35" y="86" width="170" height="13" rx="6.5" fill="#FFF1F1"/>
+    <!-- Floating geometric rings -->
+    <circle cx="60" cy="160" r="14" stroke="#801A10" stroke-width="2" fill="none"/>
+    <circle cx="120" cy="180" r="16" stroke="#F04438" stroke-width="2.5" fill="none"/>
+    <circle cx="180" cy="160" r="14" stroke="#801A10" stroke-width="2" fill="none"/>
+    <!-- Delicate connecting chain -->
+    <path d="M60 105 L60 146 M120 105 L120 164 M180 105 L180 146" stroke="#801A10" stroke-width="1.2" stroke-dasharray="2,3"/>
+  </g>
+
+  <!-- Tag Pill -->
+  <rect x="175" y="520" width="150" height="34" rx="17" fill="#111827"/>
+  <text x="250" y="542" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">MINIMAL CUFF</text>
+</svg>
+

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" fill="none">
+  <rect width="500" height="600" rx="20" fill="#FFF6F5"/>
+  <circle cx="250" cy="300" r="180" fill="#FFFFFF" stroke="#801A10" stroke-width="1.5" stroke-opacity="0.3"/>
+  
+  <!-- Rajasthani Peacock -->
+  <g transform="translate(150, 160)">
+    <path d="M70 180 C70 140 90 100 115 80 C125 70 130 55 125 40 C120 30 130 25 140 30 C150 35 150 45 145 60 C138 85 115 115 112 145 C110 175 140 195 150 220 C160 245 145 280 115 280 C85 280 70 225 70 180 Z" fill="#801A10"/>
+    <circle cx="137" cy="40" r="3" fill="#FFFFFF"/>
+    <path d="M148 37 L160 41 L148 45 Z" fill="#F04438"/>
+    <!-- Kalgi -->
+    <path d="M128 30 L120 18 M132 26 L130 14 M137 26 L142 16" stroke="#F04438" stroke-width="2"/>
+  </g>
+
+  <!-- Tag Pill -->
+  <rect x="160" y="520" width="180" height="34" rx="17" fill="#111827"/>
+  <text x="250" y="542" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">MARWARI HERITAGE</text>
+</svg>
+

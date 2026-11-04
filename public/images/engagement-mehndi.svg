@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <defs>
+    <radialGradient id="engGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF1F1"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="400" rx="16" fill="url(#engGlow)"/>
+
+  <!-- Geometric & Floral Ring Mandala Design -->
+  <g transform="translate(150, 40)">
+    <!-- Central Engagement Ring & Lotus motif -->
+    <circle cx="150" cy="150" r="110" fill="#FFFFFF" stroke="#E43636" stroke-width="1.5" stroke-opacity="0.3"/>
+    <circle cx="150" cy="150" r="85" fill="#FFF8F8" stroke="#801A10" stroke-width="1.2"/>
+
+    <!-- Diamond Ring Motif -->
+    <path d="M150 90 L170 110 L150 135 L130 110 Z" fill="#F04438" fill-opacity="0.85"/>
+    <path d="M150 90 L160 110 L150 135 L140 110 Z" fill="#FFFFFF" fill-opacity="0.6"/>
+    <circle cx="150" cy="155" r="32" stroke="#801A10" stroke-width="5" fill="none"/>
+
+    <!-- Modern Bracelet Cuff & Chains -->
+    <g stroke="#801A10" stroke-width="1.5">
+      <path d="M70 230 C120 220 180 220 230 230"/>
+      <path d="M70 240 C120 230 180 230 230 240"/>
+      <path d="M70 250 C120 240 180 240 230 250"/>
+      <!-- Hanging drops -->
+      <circle cx="100" cy="260" r="4" fill="#F04438"/>
+      <circle cx="150" cy="265" r="5" fill="#F04438"/>
+      <circle cx="200" cy="260" r="4" fill="#F04438"/>
+    </g>
+  </g>
+
+  <!-- Bottom Badge Label -->
+  <rect x="195" y="340" width="210" height="36" rx="18" fill="#111827"/>
+  <text x="300" y="363" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">ENGAGEMENT & SAGAN</text>
+</svg>
+

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <defs>
+    <radialGradient id="bridalGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF1F1"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="400" rx="16" fill="url(#bridalGlow)"/>
+  
+  <!-- Subtle decorative corner lace -->
+  <g stroke="#E43636" stroke-opacity="0.15" stroke-width="1.5">
+    <circle cx="0" cy="0" r="140" fill="none"/>
+    <circle cx="0" cy="0" r="110" fill="none" stroke-dasharray="3,3"/>
+    <circle cx="600" cy="400" r="140" fill="none"/>
+    <circle cx="600" cy="400" r="110" fill="none" stroke-dasharray="3,3"/>
+  </g>
+
+  <!-- Bridal Pair / Dulha-Dulhan Silhouette & Hastamelap Medallion -->
+  <g transform="translate(150, 40)">
+    <circle cx="150" cy="160" r="130" fill="#FFFFFF" stroke="#E43636" stroke-width="1.5" stroke-opacity="0.25"/>
+    <circle cx="150" cy="160" r="115" fill="#FFF8F8" stroke="#801A10" stroke-width="1" stroke-dasharray="4,4"/>
+
+    <!-- Bride Profile Silhouette in Henna Ink -->
+    <path d="M110 130 C110 110 125 95 145 95 C160 95 168 102 170 112 C172 120 168 126 160 130 C170 135 178 145 180 160 C182 175 175 190 160 195 C145 200 130 195 125 185 C115 185 110 170 110 155 Z" fill="#801A10"/>
+    
+    <!-- Bridal Maang Tikka & Veil Arc -->
+    <path d="M145 90 C175 90 200 120 205 160 C210 200 190 230 150 230" stroke="#F04438" stroke-width="2" fill="none" stroke-dasharray="4,2"/>
+    <circle cx="145" cy="88" r="4" fill="#F04438"/>
+
+    <!-- Intricate Floral jaal surround -->
+    <g stroke="#801A10" stroke-width="1.2" opacity="0.8">
+      <path d="M50 160 Q100 110 150 160 Q200 210 250 160"/>
+      <path d="M50 160 Q100 210 150 160 Q200 110 250 160"/>
+    </g>
+
+    <!-- Auspicious Kalash & Coconut -->
+    <g transform="translate(130, 220)">
+      <path d="M10 25 C10 15 30 15 30 25 L35 45 C35 55 5 55 5 45 Z" fill="#801A10"/>
+      <circle cx="20" cy="12" r="10" fill="#F04438"/>
+      <path d="M12 12 L20 2 L28 12 Z" fill="#801A10"/>
+    </g>
+  </g>
+
+  <!-- Bottom Badge Label -->
+  <rect x="210" y="340" width="180" height="36" rx="18" fill="#111827"/>
+  <text x="300" y="363" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">ROYAL BRIDAL MEHNDI</text>
+</svg>
+
