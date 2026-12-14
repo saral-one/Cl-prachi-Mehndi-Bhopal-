@@ -14,14 +14,15 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
           {/* Brand Info */}
           <div className="lg:col-span-5 space-y-4">
-            <div className="relative w-48 h-12">
-              <Image
-                src="/images/logo.svg"
-                alt="Prachi Mehndi Bhopal"
-                fill
-                className="object-contain brightness-0 invert"
-              />
-            </div>
+            <Image
+              src="/images/logo.svg"
+              alt="Prachi Mehndi Bhopal"
+              width={192}
+              height={48}
+              unoptimized
+              loading="lazy"
+              className="h-12 w-auto max-w-[192px] object-contain object-left brightness-0 invert"
+            />
 
             <p className="text-sm text-gray-400 max-w-sm leading-relaxed">
               Dedicated bridal and occasion mehndi artist serving Bhopal, Madhya Pradesh. Handcrafted

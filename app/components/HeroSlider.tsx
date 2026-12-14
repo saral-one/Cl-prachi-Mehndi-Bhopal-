@@ -44,7 +44,9 @@ export function HeroSlider({ slides = [] }: HeroSliderProps) {
           src="/images/hero-mehndi.svg"
           alt="Intricate bridal mehndi design art by Prachi Mehndi Bhopal"
           fill
-          priority
+          sizes="(max-width: 1024px) 100vw, 448px"
+          loading="eager"
+          fetchPriority="high"
           className="object-contain p-2 hover:scale-[1.02] transition-transform duration-300"
         />
       </div>
@@ -60,7 +62,9 @@ export function HeroSlider({ slides = [] }: HeroSliderProps) {
           src={slide.image}
           alt={slide.altText || "Bridal mehndi artwork by Prachi Mehndi Bhopal"}
           fill
-          priority
+          sizes="(max-width: 1024px) 100vw, 448px"
+          loading="eager"
+          fetchPriority="high"
           className="object-contain p-2 hover:scale-[1.02] transition-transform duration-300"
         />
         {slide.title && (
@@ -95,7 +99,9 @@ export function HeroSlider({ slides = [] }: HeroSliderProps) {
               src={slide.image}
               alt={slide.altText || `Bridal mehndi slide ${index + 1}`}
               fill
-              priority={index === 0}
+              sizes="(max-width: 1024px) 100vw, 448px"
+              loading={index === 0 ? "eager" : "lazy"}
+              fetchPriority={index === 0 ? "high" : "auto"}
               className="object-contain p-2 transition-transform duration-500 group-hover:scale-[1.02]"
             />
             {slide.title && (
@@ -149,3 +155,4 @@ export function HeroSlider({ slides = [] }: HeroSliderProps) {
     </div>
   );
 }
+

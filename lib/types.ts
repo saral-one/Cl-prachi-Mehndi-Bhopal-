@@ -48,3 +48,4 @@ export interface SiteContent {
   designCards: DesignCard[];
   updatedAt: string;
 }
+

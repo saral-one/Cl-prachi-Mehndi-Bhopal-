@@ -1,0 +1,268 @@
+{
+  "heroSlides": [
+    {
+      "id": "hero-slide-2",
+      "image": "/images/bridal-mehndi.svg",
+      "altText": "Custom couple silhouettes and jaali lattice henna for weddings",
+      "title": "Bespoke Couple Motifs",
+      "subtitle": "Intricate Wedding Craftsmanship",
+      "enabled": true,
+      "order": 1,
+      "createdAt": "2026-11-04T18:15:37.436Z"
+    },
+    {
+      "id": "hero-slide-3",
+      "image": "/images/traditional-rajasthani.svg",
+      "altText": "Traditional Marwari peacock and royal kalash henna pattern",
+      "title": "Heritage Marwari Traditions",
+      "subtitle": "Rich, Deep Mahogany Stains",
+      "enabled": true,
+      "order": 2,
+      "createdAt": "2026-11-04T18:15:37.436Z"
+    },
+    {
+      "id": "slide-1793823358464",
+      "image": "/uploads/media-1793823342405-2bf92d1b.jpg",
+      "altText": "",
+      "title": "Royal mendhi",
+      "enabled": true,
+      "order": 3,
+      "createdAt": "2026-11-04T20:15:58.464Z"
+    }
+  ],
+  "celebrationCards": [
+    {
+      "id": "full-bridal",
+      "title": "Full Bridal Mehndi",
+      "subtitle": "Intricate, bespoke royal artistry for your wedding day",
+      "description": "Comprehensive bridal henna tailored to your personal love story. Includes custom dulha-dulhan portraits, dhol-shehnai motifs, jaali details, hastamelap, and rich wrist-to-elbow patterns.",
+      "coverage": "Both arms up to elbows + Feet up to mid-calf",
+      "estimatedTime": "4.5 to 6 hours",
+      "idealFor": "Weddings, Sangeet & Main Bridal Ceremonies",
+      "features": [
+        "Personalized couple portraits and groom name hidden elegantly",
+        "Dense Rajasthani/Marwari jaali and floral lace detailing",
+        "Symmetrical feet mehndi matching hand motifs",
+        "Includes complimentary post-application lemon-sugar sealant spray"
+      ],
+      "images": [
+        "/images/bridal-mehndi.svg"
+      ],
+      "category": "bridal",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "engagement-sagan",
+      "title": "Engagement & Sagan Mehndi",
+      "subtitle": "Graceful elegance with contemporary balance",
+      "description": "Semi-heavy designs tailored for roka, ring ceremonies, and sagan. Balanced between traditional density and modern negative space for a photogenic, classy statement.",
+      "coverage": "Palms to mid-forearm (front & back) + Optional feet motifs",
+      "estimatedTime": "2 to 3 hours",
+      "idealFor": "Engagements, Roka, Tilak, and Pre-Wedding Parties",
+      "features": [
+        "Modern cuffs and intricate bracelet bands",
+        "Fine floral mandalas with shaded petal work",
+        "Clean finger jewelry accents",
+        "Designed to complement rings and engagement attire"
+      ],
+      "images": [
+        "/images/engagement-mehndi.svg"
+      ],
+      "category": "engagement",
+      "enabled": true,
+      "order": 2
+    },
+    {
+      "id": "arabic-fusion",
+      "title": "Indo-Arabic & Contemporary Fusion",
+      "subtitle": "Bold strokes, fluid trails, and breathable elegance",
+      "description": "Featuring fluid diagonal floral bel (creepers), shaded leaves, bold leafy borders, and chic negative space. An eye-catching contemporary style that dries faster and looks striking in photos.",
+      "coverage": "Palms to wrist or mid-arm with flowing bels",
+      "estimatedTime": "1 to 2 hours",
+      "idealFor": "Cocktails, Bridesmaids, Receptions, and Modern Brides",
+      "features": [
+        "High-contrast thick-and-thin line work",
+        "Shaded rose and lotus elements",
+        "Quick drying and elegant photo aesthetic",
+        "Can be applied on front or back hands"
+      ],
+      "images": [
+        "/images/arabic-mehndi.svg"
+      ],
+      "category": "arabic",
+      "enabled": true,
+      "order": 3
+    },
+    {
+      "id": "traditional-marwari",
+      "title": "Traditional Rajasthani & Marwari",
+      "subtitle": "Timeless cultural motifs with high pattern density",
+      "description": "Classical heritage patterns featuring peacocks (mor), kalash, elephants (haathi), fine checks (jaali), and detailed borders reflecting rich Indian wedding traditions.",
+      "coverage": "Full hands, wrists, and feet with continuous intricate fill",
+      "estimatedTime": "3.5 to 5 hours",
+      "idealFor": "Traditional Weddings, Godh Bharai, and Cultural Milestones",
+      "features": [
+        "Authentic royal Rajasthani heritage patterns",
+        "Dense mesh and lattice (jaali) filling",
+        "Traditional auspicious wedding symbols",
+        "Dark-staining natural henna paste"
+      ],
+      "images": [
+        "/images/traditional-rajasthani.svg"
+      ],
+      "category": "rajasthani",
+      "enabled": true,
+      "order": 4
+    },
+    {
+      "id": "festive-karwachauth",
+      "title": "Festive & Occasion Mehndi",
+      "subtitle": "Celebratory henna for joyous cultural festivals",
+      "description": "Designed for festive occasions such as Karwa Chauth, Teej, Eid, Diwali, Raksha Bandhan, and Chhath Puja. Quick, gorgeous motifs that bring traditional charm.",
+      "coverage": "Front and back hands up to wrist or forearm",
+      "estimatedTime": "45 mins to 1.5 hours",
+      "idealFor": "Karwa Chauth, Haryali Teej, Eid, Diwali, Bhai Dooj",
+      "features": [
+        "Auspicious moon and floral mandalas for Karwa Chauth",
+        "Speedy yet neat and intricate application",
+        "Special home visit slots available in Bhopal for festival dates",
+        "Natural stain that blooms rich within 24–48 hours"
+      ],
+      "images": [
+        "/images/festive-mehndi.svg"
+      ],
+      "category": "festive",
+      "enabled": true,
+      "order": 5
+    },
+    {
+      "id": "guest-family-group",
+      "title": "Guest & Family Group Mehndi",
+      "subtitle": "Smooth, coordinated mehndi service for wedding gatherings",
+      "description": "Dedicated group mehndi sessions for sangeet nights, mehendi parties, and bridal squads. Prachi coordinates clean, beautiful designs so all your guests feel pampered on time.",
+      "coverage": "1 or 2 side hands per guest (customizable packages)",
+      "estimatedTime": "Custom schedule based on guest count",
+      "idealFor": "Bridal squad, mother of the bride, sisters & guests",
+      "features": [
+        "Consistent speed and fine finish per guest",
+        "Choice of quick modern Arabic bels or traditional round mandalas",
+        "Organized pacing to avoid guest waiting queues",
+        "Clear per-hand or per-hour group packages available upon enquiry"
+      ],
+      "images": [
+        "/images/guest-mehndi.svg"
+      ],
+      "category": "family",
+      "enabled": true,
+      "order": 6
+    }
+  ],
+  "designCategories": [
+    {
+      "id": "bridal",
+      "name": "Bridal",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "arabic",
+      "name": "Arabic Fusion",
+      "enabled": true,
+      "order": 2
+    },
+    {
+      "id": "traditional",
+      "name": "Traditional Marwari",
+      "enabled": true,
+      "order": 3
+    },
+    {
+      "id": "floral",
+      "name": "Floral & Mandala",
+      "enabled": true,
+      "order": 4
+    },
+    {
+      "id": "minimal",
+      "name": "Minimalist Cuffs",
+      "enabled": true,
+      "order": 5
+    }
+  ],
+  "designCards": [
+    {
+      "id": "gal-1",
+      "title": "Royal Bridal Portrait & Jaali Hands",
+      "category": "bridal",
+      "description": "Intricate royal wedding motifs with custom bride & groom silhouettes and fine mesh jaal.",
+      "image": "/images/gallery-1.svg",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "gal-2",
+      "title": "Graceful Indo-Arabic Floral Trail",
+      "category": "arabic",
+      "description": "Flowing diagonal bel with bold shaded petals and negative space bracelet cuff.",
+      "image": "/images/gallery-2.svg",
+      "enabled": true,
+      "order": 2
+    },
+    {
+      "id": "gal-3",
+      "title": "Traditional Marwari Peacock & Kalash",
+      "category": "traditional",
+      "description": "Heritage Rajasthani density featuring auspicious peacocks, paisleys, and lotus buds.",
+      "image": "/images/gallery-3.svg",
+      "enabled": true,
+      "order": 3
+    },
+    {
+      "id": "gal-4",
+      "title": "Symmetrical Bridal Feet Henna",
+      "category": "bridal",
+      "description": "Delicate payal border, ankle cuffs, and intricate toe caps designed for wedding sandals.",
+      "image": "/images/gallery-4.svg",
+      "enabled": true,
+      "order": 4
+    },
+    {
+      "id": "gal-5",
+      "title": "Contemporary Minimalist Wrist Cuff",
+      "category": "minimal",
+      "description": "Chic geometric and vine wristband with minimalist finger chains for modern occasions.",
+      "image": "/images/gallery-5.svg",
+      "enabled": true,
+      "order": 5
+    },
+    {
+      "id": "gal-6",
+      "title": "Festive Circular Mandala & Lotus Palms",
+      "category": "floral",
+      "description": "Classic round central mandala with surrounded concentric rings and lotus accents.",
+      "image": "/images/gallery-6.svg",
+      "enabled": true,
+      "order": 6
+    },
+    {
+      "id": "gal-7",
+      "title": "Dense Forearm Bridal Glove Design",
+      "category": "bridal",
+      "description": "Full coverage from fingertips to mid-elbow with multi-layered checks and lace.",
+      "image": "/images/gallery-7.svg",
+      "enabled": true,
+      "order": 7
+    },
+    {
+      "id": "gal-8",
+      "title": "Backhand Hanging Garland Bel",
+      "category": "arabic",
+      "description": "Graceful hanging chain motif with leaf accents framing the back of the hand.",
+      "image": "/images/gallery-8.svg",
+      "enabled": true,
+      "order": 8
+    }
+  ],
+  "updatedAt": "2026-11-04T20:15:58.504Z"
+}

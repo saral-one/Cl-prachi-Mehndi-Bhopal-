@@ -1,4 +1,5 @@
 import React from "react";
+import { getSiteContent } from "@/lib/content";
 import { AnnouncementBar } from "./components/AnnouncementBar";
 import { Navbar } from "./components/Navbar";
 import { Hero } from "./components/Hero";
@@ -15,25 +16,30 @@ import { ContactEnquirySection } from "./components/ContactEnquirySection";
 import { Footer } from "./components/Footer";
 import { WhatsAppFloat } from "./components/WhatsAppFloat";
 
-export default function Home() {
+// Allow dynamic/runtime content data loading in Next 16 cache components
+export const instant = false;
+
+export default async function Home() {
+  const content = await getSiteContent();
+
   return (
     <div className="min-h-screen flex flex-col bg-white text-[#111827]">
       {/* Top Seasonal Announcement */}
       <AnnouncementBar />
 
-      {/* Main Sticky Header */}
+      {/* Main Sticky Header with Fixed Spacing */}
       <Navbar />
 
       {/* Main Content Flow */}
       <main className="flex-1">
-        {/* 1. Hero Section */}
-        <Hero />
+        {/* 1. Hero Section with Dynamic Image Slider */}
+        <Hero slides={content.heroSlides} />
 
         {/* 2. Trust Highlights Strip */}
         <TrustHighlights />
 
-        {/* 3. Services Showcase */}
-        <ServicesSection />
+        {/* 3. Artistry Tailored to Every Celebration (Services Showcase) */}
+        <ServicesSection cards={content.celebrationCards} />
 
         {/* 4. About Prachi */}
         <AboutSection />
@@ -41,8 +47,11 @@ export default function Home() {
         {/* 5. Booking Process (How It Works) */}
         <BookingProcess />
 
-        {/* 6. Curated Gallery with Category Filtering & Lightbox */}
-        <GallerySection />
+        {/* 6. Curated Mehndi Designs (Gallery with Category Filtering & Lightbox) */}
+        <GallerySection
+          categories={content.designCategories}
+          cards={content.designCards}
+        />
 
         {/* 7. Why Choose Prachi Mehndi Bhopal */}
         <WhyChooseUs />

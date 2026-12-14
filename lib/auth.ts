@@ -76,3 +76,4 @@ export async function isAuthenticated(): Promise<boolean> {
 }
 
 export const AUTH_COOKIE_NAME = COOKIE_NAME;
+

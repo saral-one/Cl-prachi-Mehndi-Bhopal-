@@ -20,6 +20,8 @@ export function AboutSection() {
                   src="/images/bridal-mehndi.svg"
                   alt="Prachi Mehndi Bhopal Artist Craftsmanship"
                   fill
+                  sizes="(max-width: 1024px) 100vw, 448px"
+                  loading="lazy"
                   className="object-contain p-4"
                 />
               </div>

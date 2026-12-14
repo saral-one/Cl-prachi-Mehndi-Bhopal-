@@ -2,28 +2,60 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import { siteConfig, GalleryItem } from "../data/siteConfig";
+import { siteConfig } from "../data/siteConfig";
 import { SparklesIcon, WhatsAppIcon, CloseIcon } from "./Icons";
+import { DesignCategory, DesignCard } from "@/lib/types";
 
-export function GallerySection() {
+interface GallerySectionProps {
+  categories?: DesignCategory[];
+  cards?: DesignCard[];
+}
+
+export function GallerySection({ categories, cards }: GallerySectionProps) {
+  // Enabled categories from props or default
+  const enabledCategories: DesignCategory[] = categories
+    ? categories.filter((c) => c.enabled)
+    : [
+        { id: "bridal", name: "Bridal", enabled: true, order: 1 },
+        { id: "arabic", name: "Arabic Fusion", enabled: true, order: 2 },
+        { id: "traditional", name: "Traditional Marwari", enabled: true, order: 3 },
+        { id: "floral", name: "Floral & Mandala", enabled: true, order: 4 },
+        { id: "minimal", name: "Minimalist Cuffs", enabled: true, order: 5 },
+      ];
+
+  // Enabled cards from props or default
+  const enabledCards: DesignCard[] = cards
+    ? cards.filter((c) => c.enabled)
+    : siteConfig.gallery.map((g, idx) => ({
+        id: g.id,
+        title: g.title,
+        category: g.category,
+        description: g.description,
+        image: g.image,
+        enabled: true,
+        order: idx + 1,
+      }));
+
   const [activeCategory, setActiveCategory] = useState<string>("all");
-  const [selectedItem, setSelectedItem] = useState<GalleryItem | null>(null);
+  const [selectedItem, setSelectedItem] = useState<DesignCard | null>(null);
+
+  // Category lookup helper for badge label
+  const categoryMap = new Map<string, string>();
+  enabledCategories.forEach((cat) => {
+    categoryMap.set(cat.id, cat.name);
+  });
 
   const filterTabs = [
     { key: "all", label: "All Designs" },
-    { key: "bridal", label: "Bridal" },
-    { key: "arabic", label: "Arabic Fusion" },
-    { key: "traditional", label: "Traditional Marwari" },
-    { key: "floral", label: "Floral & Mandala" },
-    { key: "minimal", label: "Minimalist Cuffs" },
+    ...enabledCategories.map((cat) => ({ key: cat.id, label: cat.name })),
   ];
 
   const filteredItems =
     activeCategory === "all"
-      ? siteConfig.gallery
-      : siteConfig.gallery.filter((item) => item.category === activeCategory);
+      ? enabledCards
+      : enabledCards.filter((item) => item.category === activeCategory);
 
-  const getEnquiryWhatsAppUrl = (item: GalleryItem) => {
+  const getEnquiryWhatsAppUrl = (item: DesignCard) => {
     const text = `Hello Prachi, I really liked the "${item.title}" design from your gallery. Could you let me know details and availability in Bhopal?`;
     return `https://wa.me/${siteConfig.contact.whatsappNumber}?text=${encodeURIComponent(text)}`;
   };
@@ -73,43 +105,48 @@ export function GallerySection() {
 
         {/* Gallery Cards Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {filteredItems.map((item) => (
-            <div
-              key={item.id}
-              onClick={() => setSelectedItem(item)}
-              className="group cursor-pointer rounded-3xl bg-white border border-[rgba(228,54,54,0.18)] hover:border-[#F04438]/60 hover:shadow-xl hover:shadow-red-950/5 transition-all duration-300 overflow-hidden flex flex-col"
-            >
-              {/* Image Frame */}
-              <div className="relative aspect-[4/5] w-full bg-[#FFF7F7] overflow-hidden">
-                <Image
-                  src={item.image}
-                  alt={`${item.title} by Prachi Mehndi Bhopal`}
-                  fill
-                  className="object-contain p-4 group-hover:scale-105 transition-transform duration-300"
-                />
-                <div className="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[11px] font-semibold uppercase tracking-wider text-[#F04438] border border-[rgba(228,54,54,0.15)] shadow-xs">
-                  {item.categoryLabel}
-                </div>
-              </div>
-
-              {/* Info Snippet */}
-              <div className="p-5 flex-1 flex flex-col justify-between space-y-3">
-                <div>
-                  <h3 className="text-sm font-semibold text-[#111827] group-hover:text-[#F04438] transition-colors line-clamp-1">
-                    {item.title}
-                  </h3>
-                  <p className="text-xs text-gray-500 mt-1 line-clamp-2 leading-relaxed">
-                    {item.description}
-                  </p>
+          {filteredItems.map((item) => {
+            const categoryLabel = categoryMap.get(item.category) || item.category;
+            return (
+              <div
+                key={item.id}
+                onClick={() => setSelectedItem(item)}
+                className="group cursor-pointer rounded-3xl bg-white border border-[rgba(228,54,54,0.18)] hover:border-[#F04438]/60 hover:shadow-xl hover:shadow-red-950/5 transition-all duration-300 overflow-hidden flex flex-col"
+              >
+                {/* Image Frame */}
+                <div className="relative aspect-[4/5] w-full bg-[#FFF7F7] overflow-hidden">
+                  <Image
+                    src={item.image || "/images/bridal-mehndi.svg"}
+                    alt={`${item.title} by Prachi Mehndi Bhopal`}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    loading="lazy"
+                    className="object-contain p-4 group-hover:scale-105 transition-transform duration-300"
+                  />
+                  <div className="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[11px] font-semibold uppercase tracking-wider text-[#F04438] border border-[rgba(228,54,54,0.15)] shadow-xs">
+                    {categoryLabel}
+                  </div>
                 </div>
 
-                <div className="pt-3 border-t border-[rgba(228,54,54,0.1)] flex items-center justify-between text-xs text-[#F04438] font-semibold">
-                  <span>Click to view details</span>
-                  <span>→</span>
+                {/* Info Snippet */}
+                <div className="p-5 flex-1 flex flex-col justify-between space-y-3">
+                  <div>
+                    <h3 className="text-sm font-semibold text-[#111827] group-hover:text-[#F04438] transition-colors line-clamp-1">
+                      {item.title}
+                    </h3>
+                    <p className="text-xs text-gray-500 mt-1 line-clamp-2 leading-relaxed">
+                      {item.description}
+                    </p>
+                  </div>
+
+                  <div className="pt-3 border-t border-[rgba(228,54,54,0.1)] flex items-center justify-between text-xs text-[#F04438] font-semibold">
+                    <span>Click to view details</span>
+                    <span>→</span>
+                  </div>
                 </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
         {/* Lightbox / Detail Modal */}
@@ -135,9 +172,10 @@ export function GallerySection() {
               {/* Large Image Preview */}
               <div className="relative aspect-[4/3] w-full rounded-2xl bg-[#FFF7F7] overflow-hidden border border-[rgba(228,54,54,0.15)]">
                 <Image
-                  src={selectedItem.image}
+                  src={selectedItem.image || "/images/bridal-mehndi.svg"}
                   alt={selectedItem.title}
                   fill
+                  sizes="(max-width: 768px) 100vw, 576px"
                   className="object-contain p-4"
                 />
               </div>
@@ -146,7 +184,7 @@ export function GallerySection() {
               <div className="space-y-3">
                 <div className="flex items-center gap-2">
                   <span className="px-3 py-0.5 rounded-full bg-[#FFF1F1] text-[11px] font-semibold uppercase tracking-wider text-[#F04438]">
-                    {selectedItem.categoryLabel}
+                    {categoryMap.get(selectedItem.category) || selectedItem.category}
                   </span>
                 </div>
 
@@ -186,4 +224,3 @@ export function GallerySection() {
     </section>
   );
 }
-
